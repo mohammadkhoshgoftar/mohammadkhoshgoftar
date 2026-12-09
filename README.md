@@ -2,7 +2,7 @@
 
 ### Backend Developer | PHP & Laravel | Python & FastAPI | AI
 
-I'm a **Backend Developer** with 4+ years of experience building web applications, backend systems, and RESTful APIs.
+I'm a **Backend Developer** with 5+ years of experience building web applications, backend systems, and RESTful APIs.
 
 My primary expertise is **PHP and Laravel**, with a strong focus on clean architecture, maintainable code, scalable backend systems, and solid software engineering principles.
 
